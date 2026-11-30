@@ -1,0 +1,4 @@
+pipecat-ai[webrtc,deepgram,openai,cartesia,silero]==1.17.0
+fastapi
+uvicorn[standard]
+python-dotenv
